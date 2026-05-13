@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "Portfólio Criativo",
+  "entry": "portfolio-criativo.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-05-13T19:38:08.004Z",
+  "updatedAt": "2026-05-13T19:39:00.246Z",
+  "metadata": {
+    "identifier": "portfolio-criativo",
+    "artifactType": "text/html",
+    "inferred": false
+  }
+}

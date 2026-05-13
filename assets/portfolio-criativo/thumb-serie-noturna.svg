@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Thumbnail Serie Noturna</title>
+  <desc id="desc">Mesa escura com posters abstratos, papel off-white e marcas vermelhas.</desc>
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="3"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.18"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="900" height="900" fill="#111010"/>
+  <rect x="96" y="138" width="420" height="560" fill="#e8dcc0" transform="rotate(-7 306 418)"/>
+  <rect x="328" y="186" width="430" height="560" fill="#1a1716" stroke="#e8dcc0" stroke-opacity="0.28" transform="rotate(5 543 466)"/>
+  <rect x="158" y="220" width="280" height="26" fill="#151211"/>
+  <rect x="158" y="274" width="194" height="18" fill="#151211" opacity="0.68"/>
+  <path d="M38 650 C280 522 524 442 870 402 L880 526 C560 574 310 675 76 805 Z" fill="#8e1713" opacity="0.86"/>
+  <g stroke="#e8dcc0" stroke-opacity="0.16"><path d="M0 120H900M0 300H900M0 480H900M0 660H900"/><path d="M120 0V900M300 0V900M480 0V900M660 0V900"/></g>
+  <rect width="900" height="900" filter="url(#grain)"/>
+</svg>

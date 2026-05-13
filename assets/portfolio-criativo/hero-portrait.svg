@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Retrato editorial abstrato para hero</title>
+  <desc id="desc">Composicao escura com silhueta, textura de papel e intervencao vermelha.</desc>
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="11"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.22"/></feComponentTransfer>
+    </filter>
+    <linearGradient id="redSlash" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#2b0504"/>
+      <stop offset="0.52" stop-color="#8e1713"/>
+      <stop offset="1" stop-color="#1a1110"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="45%" cy="28%" r="54%">
+      <stop offset="0" stop-color="#756a5a" stop-opacity="0.55"/>
+      <stop offset="0.44" stop-color="#2b2420" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#0c0a0a"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="#111010"/>
+  <rect width="900" height="1200" fill="url(#spot)"/>
+  <path d="M245 1040 C250 810 286 660 350 556 C405 466 506 454 560 554 C634 690 656 848 684 1040 Z" fill="#080707" opacity="0.94"/>
+  <ellipse cx="448" cy="395" rx="132" ry="165" fill="#151211"/>
+  <path d="M290 210 C370 130 522 118 622 238 C584 204 493 214 430 264 C374 309 335 336 276 310 Z" fill="#0a0909"/>
+  <path d="M50 742 C260 624 452 553 850 496 L873 630 C522 686 296 780 80 910 Z" fill="url(#redSlash)" opacity="0.9"/>
+  <path d="M92 86 H808 V1114 H92 Z" fill="none" stroke="#efe1c5" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M136 920 H525" stroke="#efe1c5" stroke-opacity="0.42" stroke-width="3"/>
+  <path d="M136 956 H392" stroke="#efe1c5" stroke-opacity="0.22" stroke-width="2"/>
+  <rect x="640" y="90" width="72" height="1020" fill="#efe1c5" opacity="0.055"/>
+  <rect width="900" height="1200" filter="url(#grain)" opacity="0.75"/>
+</svg>

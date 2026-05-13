@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Thumbnail Palco Cru</title>
+  <desc id="desc">Palco underground com microfone, contraluz vermelho e neblina.</desc>
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="3" seed="8"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.2"/></feComponentTransfer></filter>
+    <radialGradient id="lamp" cx="50%" cy="24%" r="48%"><stop offset="0" stop-color="#8e1713" stop-opacity="0.95"/><stop offset="0.44" stop-color="#3b0b0a" stop-opacity="0.54"/><stop offset="1" stop-color="#0c0a0a" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="900" height="900" fill="#0e0c0c"/>
+  <rect width="900" height="900" fill="url(#lamp)"/>
+  <path d="M0 638 C220 594 665 594 900 638 V900 H0 Z" fill="#161313"/>
+  <path d="M450 258 V668" stroke="#e8dcc0" stroke-opacity="0.76" stroke-width="7"/>
+  <ellipse cx="450" cy="232" rx="38" ry="58" fill="#0b0909" stroke="#e8dcc0" stroke-opacity="0.56" stroke-width="5"/>
+  <path d="M306 706 H594" stroke="#e8dcc0" stroke-opacity="0.5" stroke-width="8"/>
+  <path d="M450 668 L360 790 M450 668 L540 790" stroke="#e8dcc0" stroke-opacity="0.26" stroke-width="5"/>
+  <g stroke="#e8dcc0" stroke-opacity="0.08"><path d="M100 0V900M260 0V900M640 0V900M800 0V900"/><path d="M0 180H900M0 360H900M0 540H900"/></g>
+  <rect width="900" height="900" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 900" role="img" aria-labelledby="title desc">
+  <title id="title">Banner Arquivo de Participacoes</title>
+  <desc id="desc">Colagem abstrata com tiras de contato, papel rasgado e gesto vermelho.</desc>
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="15"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.18"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1536" height="900" fill="#100f0f"/>
+  <rect x="80" y="74" width="430" height="704" fill="#e8dcc0" opacity="0.92" transform="rotate(-3 295 426)"/>
+  <rect x="580" y="106" width="220" height="670" fill="#191615" stroke="#e8dcc0" stroke-opacity="0.32"/>
+  <rect x="842" y="82" width="560" height="720" fill="#151211" stroke="#e8dcc0" stroke-opacity="0.22" transform="rotate(2 1122 442)"/>
+  <g fill="#e8dcc0" opacity="0.16">
+    <rect x="610" y="136" width="160" height="98"/><rect x="610" y="260" width="160" height="98"/><rect x="610" y="384" width="160" height="98"/><rect x="610" y="508" width="160" height="98"/><rect x="610" y="632" width="160" height="98"/>
+  </g>
+  <path d="M20 548 C420 360 795 330 1510 240 L1536 416 C875 495 494 565 32 780 Z" fill="#8e1713" opacity="0.86"/>
+  <g stroke="#e8dcc0" stroke-opacity="0.12"><path d="M0 180H1536M0 360H1536M0 540H1536M0 720H1536"/><path d="M192 0V900M384 0V900M768 0V900M1152 0V900M1344 0V900"/></g>
+  <rect width="1536" height="900" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Textura abstrata</title>
+  <desc id="desc">Fundo abstrato preto, off-white e vermelho para banco visual.</desc>
+  <defs>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="1" numOctaves="4" seed="22"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.25"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="900" height="900" fill="#12100f"/>
+  <circle cx="180" cy="240" r="180" fill="#e8dcc0" opacity="0.12"/>
+  <path d="M122 120 L802 86 L756 802 L96 742 Z" fill="none" stroke="#e8dcc0" stroke-opacity="0.28" stroke-width="3"/>
+  <path d="M0 610 C220 514 480 475 900 320 V458 C530 585 250 668 0 812 Z" fill="#8e1713" opacity="0.75"/>
+  <g stroke="#e8dcc0" stroke-opacity="0.14"><path d="M0 225H900M0 450H900M0 675H900"/><path d="M225 0V900M450 0V900M675 0V900"/></g>
+  <rect width="900" height="900" filter="url(#grain)"/>
+</svg>
